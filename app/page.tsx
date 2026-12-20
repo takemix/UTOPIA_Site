@@ -111,7 +111,7 @@ export default function Home() {
                 <p>Daisychain Chicago、The Lot Radio NYC、Rinse FM London、Festimi Amsterdam、RefugeWorld、wide Berlinなど、世界各地のラジオ番組やポッドキャストでDJミックスが取り上げられてきた。</p>
               </div>
               <div className="profile-card__bio profile-card__bio--en" lang="en">
-                <p>(they/them) is a DJ and artist based in Fukuoka and the unceded lands of the Chinook and Multnomah tribes. cay is a co-founder of UwU, a multidisciplinary artist collective creating immersive events for T/GNC and QTBIPOC communities to dance in safety.</p>
+                <p>cay horiuchi (they/them) is a DJ and artist based in Fukuoka and the unceded lands of the Chinook and Multnomah tribes. cay is a co-founder of UwU, a multidisciplinary artist collective creating immersive events for T/GNC and QTBIPOC communities to dance in safety.</p>
                 <p>cay weaves in multitudes of genres from house, humidifier bass, disco, zouk, city pop, to ambient into their playful set, guiding the dancers to a place beyond binary and borders. Through their set filled with imagination and infinite giggles, they wish to help create a sweet dance floor where people can dance freely with friends and lovers under the sun and the moon.</p>
               </div>
             </div>
