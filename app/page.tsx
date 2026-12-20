@@ -8,6 +8,10 @@ export default function Home() {
       <Navbar />
 
       <section className="hero" aria-label="UTOPIA">
+          <div className="new-year-ornaments" aria-hidden="true" style={{ position: "absolute", inset: 0, overflow: "hidden", pointerEvents: "none", zIndex: 0 }}>
+            <svg style={{ position: "absolute", bottom: "-2rem", left: "-3vw", width: "clamp(230px, 34vw, 580px)", height: "auto", opacity: .22 }} viewBox="150 0 650 887"><image href="/images/new-year-ornaments.png" width="1774" height="887" /></svg>
+            <svg style={{ position: "absolute", bottom: "-2rem", right: "-3vw", width: "clamp(230px, 34vw, 580px)", height: "auto", opacity: .22 }} viewBox="900 0 670 887"><image href="/images/new-year-ornaments.png" width="1774" height="887" /></svg>
+          </div>
         <div className="hero__content">
           <p className="hero__tagline">{"\\ TECHNO & HOUSE PARTY //"}</p>
           <div className="hero__logo-wrap">
@@ -29,10 +33,6 @@ export default function Home() {
             <p className="hero__guest">
               cay horiuchi
             </p>
-          </div>
-          <div className="new-year-ornaments" aria-hidden="true">
-            <svg viewBox="150 0 650 887"><image href="/images/new-year-ornaments.png" width="1774" height="887" /></svg>
-            <svg viewBox="900 0 670 887"><image href="/images/new-year-ornaments.png" width="1774" height="887" /></svg>
           </div>
           <a href="#lineup" className="hero__cta">
             LINE-UP を見る ↓
@@ -103,7 +103,6 @@ export default function Home() {
             <div className="profile-card__body">
               <h3 className="profile-card__name">cay horiuchi</h3>
               <div className="profile-card__bio" lang="ja">
-                <h4 className="profile-language">日本語</h4>
                 <p>福岡・ポートランドを中心に活動するDJ／アーティスト。</p>
                 <p>LGBTQIA＋コミュニティが安心して踊れるアンダーグラウンド イベントを生み出すマルチディシプリナリ アーティスト コレクティブ UwUの共同創設者でもある。</p>
                 <p>House、Disco、Zouk、City Pop、Ambientなど、無数のジャンルを織り交ぜたセットでダンサーたちを国境なきエリアへ導く。</p>
@@ -112,7 +111,6 @@ export default function Home() {
                 <p>Daisychain Chicago、The Lot Radio NYC、Rinse FM London、Festimi Amsterdam、RefugeWorld、wide Berlinなど、世界各地のラジオ番組やポッドキャストでDJミックスが取り上げられてきた。</p>
               </div>
               <div className="profile-card__bio profile-card__bio--en" lang="en">
-                <h4 className="profile-language">English</h4>
                 <p>(they/them) is a DJ and artist based in Fukuoka and the unceded lands of the Chinook and Multnomah tribes. cay is a co-founder of UwU, a multidisciplinary artist collective creating immersive events for T/GNC and QTBIPOC communities to dance in safety.</p>
                 <p>cay weaves in multitudes of genres from house, humidifier bass, disco, zouk, city pop, to ambient into their playful set, guiding the dancers to a place beyond binary and borders. Through their set filled with imagination and infinite giggles, they wish to help create a sweet dance floor where people can dance freely with friends and lovers under the sun and the moon.</p>
               </div>

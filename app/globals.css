@@ -840,13 +840,31 @@ img {
 .profile-card--cay .profile-card__photo img { width: 100%; height: auto; }
 .profile-card--cay .profile-card__body { width: 100%; }
 .profile-card__bio p + p { margin-top: 1rem; }
-.profile-language { color: var(--yellow); font-size: .8rem; font-weight: 700; letter-spacing: .12em; margin-bottom: 1rem; }
 .profile-card__bio--en { border-top: 1px solid rgba(248,227,101,.3); padding-top: 1.5rem; margin-top: .75rem; }
-.new-year-ornaments { display: flex; width: 100%; justify-content: space-between; align-items: flex-end; gap: 3rem; }
-.new-year-ornaments svg { width: 24%; height: auto; overflow: hidden; }
 @media (max-width: 539px) { .profile-card--cay { padding: 1.1rem; } .hero__logo-wrap { margin-top: 1rem; } }
 
-.new-year-ornaments { margin-top: -1.5rem; margin-bottom: -2rem; }
-.new-year-ornaments svg { opacity: .35; }
 
 .date-main > span { display: block; white-space: nowrap; }
+
+.new-year-ornaments {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  overflow: hidden;
+  z-index: 0;
+}
+.new-year-ornaments svg {
+  position: absolute;
+  bottom: -2rem;
+  width: clamp(260px, 34vw, 580px);
+  height: auto;
+  opacity: .22;
+  overflow: hidden;
+}
+.new-year-ornaments svg:first-child { left: -2vw; }
+.new-year-ornaments svg:last-child { right: -2vw; }
+@media (max-width: 600px) {
+  .new-year-ornaments svg { width: 62vw; bottom: 1rem; opacity: .16; }
+  .new-year-ornaments svg:first-child { left: -12vw; }
+  .new-year-ornaments svg:last-child { right: -12vw; }
+}
