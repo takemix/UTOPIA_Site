@@ -1,4 +1,3 @@
-import AutumnLeaves from "./components/AutumnLeaves";
 import Countdown from "./components/Countdown";
 import FadeUp from "./components/FadeUp";
 import Navbar from "./components/Navbar";
@@ -9,15 +8,15 @@ export default function Home() {
       <Navbar />
 
       <section className="hero" aria-label="UTOPIA">
-        <AutumnLeaves />
         <div className="hero__content">
           <p className="hero__tagline">{"\\ TECHNO & HOUSE PARTY //"}</p>
           <div className="hero__logo-wrap">
+            <img className="hero__sunrise" src="/images/first-sunrise.png" alt="" aria-hidden="true" width={1536} height={1024} />
             <img src="/images/utopia-1.png" alt="UTOPIA" width={400} height={200} />
           </div>
           <div className="dashes" />
           <div className="hero__date">
-            <p className="date-main">2026/11/19 Thu 20:00〜1:00</p>
+            <p className="date-main"><span>2027/1/21 Thu</span><span>20:00〜1:00</span></p>
             <p className="date-venue">@KIETH FLACK 1F</p>
             <p className="date-charge">CHARGE FREE! (1Drink Order)</p>
           </div>
@@ -28,8 +27,12 @@ export default function Home() {
           <div className="hero__next">
             <span className="badge">GUEST DJ</span>
             <p className="hero__guest">
-              DJ OSAWA <span>(3D)</span>
+              cay horiuchi
             </p>
+          </div>
+          <div className="new-year-ornaments" aria-hidden="true">
+            <svg viewBox="150 0 650 887"><image href="/images/new-year-ornaments.png" width="1774" height="887" /></svg>
+            <svg viewBox="900 0 670 887"><image href="/images/new-year-ornaments.png" width="1774" height="887" /></svg>
           </div>
           <a href="#lineup" className="hero__cta">
             LINE-UP を見る ↓
@@ -51,7 +54,6 @@ export default function Home() {
       </section>
 
       <section className="lineup" id="lineup">
-        <AutumnLeaves variant={1} />
         <div className="container">
           <FadeUp>
             <h2 className="section-title">LINE-UP</h2>
@@ -59,8 +61,7 @@ export default function Home() {
           <FadeUp>
             <span className="badge">GUEST DJ</span>
             <div className="guest-dj">
-              <span className="guest-dj__name">DJ OSAWA</span>
-              <span className="guest-dj__note">(3D)</span>
+              <span className="guest-dj__name">cay horiuchi</span>
             </div>
           </FadeUp>
           <FadeUp>
@@ -91,35 +92,36 @@ export default function Home() {
       </section>
 
       <section className="profile" id="profile">
-        <AutumnLeaves variant={2} />
         <div className="container">
           <FadeUp>
             <h2 className="section-title">GUEST DJ</h2>
           </FadeUp>
-          <FadeUp className="profile-card">
+          <FadeUp className="profile-card profile-card--cay">
             <div className="profile-card__photo">
-              <img
-                src="/images/dj-osawa.jpg"
-                alt="DJ OSAWA"
-                width={1536}
-                height={2048}
-                loading="lazy"
-              />
+              <img src="/images/cay-horiuchi.jpeg" alt="cay horiuchi" width={2048} height={2048} loading="lazy" />
             </div>
             <div className="profile-card__body">
-              <p className="profile-card__name">
-                DJ OSAWA{" "}<span className="profile-card__note">(3D)</span>
-              </p>
-              <p className="profile-card__bio">
-                2000年初頭、小倉MEGAHERTZのテクノパーティー「3D」でレジデントを務める。テクノ、エレクトロを中心に、gigoloサウンドを織り交ぜた選曲。
-              </p>
+              <h3 className="profile-card__name">cay horiuchi</h3>
+              <div className="profile-card__bio" lang="ja">
+                <h4 className="profile-language">日本語</h4>
+                <p>福岡・ポートランドを中心に活動するDJ／アーティスト。</p>
+                <p>LGBTQIA＋コミュニティが安心して踊れるアンダーグラウンド イベントを生み出すマルチディシプリナリ アーティスト コレクティブ UwUの共同創設者でもある。</p>
+                <p>House、Disco、Zouk、City Pop、Ambientなど、無数のジャンルを織り交ぜたセットでダンサーたちを国境なきエリアへ導く。</p>
+                <p>お日さまの下でもお月さまの下でも、友だちや恋人と自由に踊れるダンスフロアを共につくりたいとの願いをこめて。</p>
+                <p>これまでにポートランド、サンフランシスコ、ピッツバーグ、シアトル、シカゴ、ニューヨークなど、北米各地のクラブやフェスで活躍。</p>
+                <p>Daisychain Chicago、The Lot Radio NYC、Rinse FM London、Festimi Amsterdam、RefugeWorld、wide Berlinなど、世界各地のラジオ番組やポッドキャストでDJミックスが取り上げられてきた。</p>
+              </div>
+              <div className="profile-card__bio profile-card__bio--en" lang="en">
+                <h4 className="profile-language">English</h4>
+                <p>(they/them) is a DJ and artist based in Fukuoka and the unceded lands of the Chinook and Multnomah tribes. cay is a co-founder of UwU, a multidisciplinary artist collective creating immersive events for T/GNC and QTBIPOC communities to dance in safety.</p>
+                <p>cay weaves in multitudes of genres from house, humidifier bass, disco, zouk, city pop, to ambient into their playful set, guiding the dancers to a place beyond binary and borders. Through their set filled with imagination and infinite giggles, they wish to help create a sweet dance floor where people can dance freely with friends and lovers under the sun and the moon.</p>
+              </div>
             </div>
           </FadeUp>
         </div>
       </section>
 
       <section className="info" id="info">
-        <AutumnLeaves variant={3} />
         <div className="container">
           <FadeUp>
             <h2 className="section-title">EVENT INFO</h2>
@@ -127,7 +129,7 @@ export default function Home() {
           <FadeUp className="info-table">
             <div className="info-row">
               <span className="info-row__label">DATE</span>
-              <span className="info-row__val">2026/11/19 (Thu)</span>
+              <span className="info-row__val">2027/1/21 (Thu)</span>
             </div>
             <div className="info-row">
               <span className="info-row__label">TIME</span>
@@ -143,7 +145,7 @@ export default function Home() {
             </div>
             <div className="info-row">
               <span className="info-row__label">GUEST</span>
-              <span className="info-row__val">DJ OSAWA (3D)</span>
+              <span className="info-row__val">cay horiuchi</span>
             </div>
             <div className="info-row">
               <span className="info-row__label">CHARGE</span>
@@ -154,7 +156,6 @@ export default function Home() {
       </section>
 
       <section className="venue" id="venue">
-        <AutumnLeaves variant={4} />
         <div className="container">
           <FadeUp>
             <h2 className="section-title">VENUE</h2>
@@ -200,7 +201,7 @@ export default function Home() {
               TECHNO &amp; HOUSE PARTY @ KIETH FLACK
             </p>
           </div>
-          <p className="footer__guest">2026/11/19 · GUEST DJ DJ OSAWA (3D)</p>
+          <p className="footer__guest">2027/1/21 · GUEST DJ cay horiuchi</p>
         </div>
       </footer>
     </div>

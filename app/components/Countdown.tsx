@@ -2,7 +2,7 @@
 
 import { useEffect, useState } from "react";
 
-const TARGET = new Date("2026-11-19T20:00:00+09:00");
+const TARGET = new Date("2027-01-21T20:00:00+09:00");
 
 function pad(n: number) {
   return String(n).padStart(2, "0");
