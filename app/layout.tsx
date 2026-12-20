@@ -51,8 +51,9 @@ export async function generateMetadata(): Promise<Metadata> {
       images: [`${origin}/images/utopia20270121_insta.png`],
     },
     icons: {
-      icon: "/favicon.svg",
-      shortcut: "/favicon.svg",
+      icon: [{ url: "/favicon.svg?v=utopia-u", type: "image/svg+xml" }, { url: "/favicon.ico", sizes: "any" }],
+      shortcut: "/favicon.svg?v=utopia-u",
+      apple: "/apple-touch-icon.png",
     },
   };
 }
