@@ -9,8 +9,8 @@ export default function Home() {
 
       <section className="hero" aria-label="UTOPIA">
           <div className="new-year-ornaments" aria-hidden="true" style={{ position: "absolute", inset: 0, overflow: "hidden", pointerEvents: "none", zIndex: 0 }}>
-            <svg style={{ position: "absolute", bottom: "-2rem", left: "-3vw", width: "clamp(230px, 34vw, 580px)", height: "auto", opacity: .22 }} viewBox="150 0 650 887"><image href="/images/new-year-ornaments.png" width="1774" height="887" /></svg>
-            <svg style={{ position: "absolute", bottom: "-2rem", right: "-3vw", width: "clamp(230px, 34vw, 580px)", height: "auto", opacity: .22 }} viewBox="900 0 670 887"><image href="/images/new-year-ornaments.png" width="1774" height="887" /></svg>
+            <svg style={{ position: "absolute", bottom: "-2rem", left: "-3vw", width: "clamp(184px, 27.2vw, 464px)", height: "auto", opacity: .22 }} viewBox="150 0 650 887"><image href="/images/new-year-ornaments.png" width="1774" height="887" /></svg>
+            <svg style={{ position: "absolute", bottom: "-2rem", right: "-3vw", width: "clamp(184px, 27.2vw, 464px)", height: "auto", opacity: .22 }} viewBox="900 0 670 887"><image href="/images/new-year-ornaments.png" width="1774" height="887" /></svg>
           </div>
         <div className="hero__content">
           <p className="hero__tagline">{"\\ TECHNO & HOUSE PARTY //"}</p>

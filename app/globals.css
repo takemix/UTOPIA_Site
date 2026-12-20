@@ -856,7 +856,7 @@ img {
 .new-year-ornaments svg {
   position: absolute;
   bottom: -2rem;
-  width: clamp(260px, 34vw, 580px);
+  width: clamp(208px, 27.2vw, 464px);
   height: auto;
   opacity: .22;
   overflow: hidden;
@@ -864,7 +864,7 @@ img {
 .new-year-ornaments svg:first-child { left: -2vw; }
 .new-year-ornaments svg:last-child { right: -2vw; }
 @media (max-width: 600px) {
-  .new-year-ornaments svg { width: 62vw; bottom: 1rem; opacity: .16; }
+  .new-year-ornaments svg { width: 49.6vw; bottom: 1rem; opacity: .16; }
   .new-year-ornaments svg:first-child { left: -12vw; }
   .new-year-ornaments svg:last-child { right: -12vw; }
 }
